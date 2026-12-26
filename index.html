@@ -119,3 +119,4 @@ function jump(id){const run=()=>{const e=id&&id!='res'&&$('#'+id);if(e)e.scrollI
 onhashchange=()=>{draw();scrollTo(0,0)};
 (async()=>{let d;try{d=localStorage.draft?JSON.parse(localStorage.draft):await(await fetch('data.json',{cache:'no-store'})).json()}catch(e){}D={...DEF,...d,s:{...DEF.s,...d?.s}};if(D.s.logo=='logo.png')D.s.logo='';draw()})();
 </script></body></html>
+
